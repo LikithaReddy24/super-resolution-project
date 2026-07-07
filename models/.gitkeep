@@ -1,0 +1,5 @@
+# This file exists only to keep the models/ folder in git.
+# The actual AI weights (RealESRGAN_x4plus.pth) are NOT included in the repo.
+# They are downloaded automatically when you first run pipeline.py
+# OR manually from:
+#   https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth

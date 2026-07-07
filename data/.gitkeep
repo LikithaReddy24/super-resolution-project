@@ -1,0 +1,5 @@
+# This file exists only to keep the data/ folder in git.
+# Raw images (DIV2K dataset) and processed outputs are NOT included in the repo.
+# To download the dataset, run:
+#   python data/download_div2k.py --lr-only    (~480 MB, enough to run the pipeline)
+#   python data/download_div2k.py --all        (~10 GB, includes HR ground-truth images)
